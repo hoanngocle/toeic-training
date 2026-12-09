@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#153e34">
+  <meta name="color-scheme" content="light">
+  <title>E. SPACE — Con đường tu luyện tiếng Anh</title>
+  <link rel="preload" as="image" href="assets/hero-landscape.webp">
+  <link rel="preload" as="image" href="assets/hero-character.webp">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Đến nội dung chính</a>
+  <aside class="sidebar">
+    <a class="brand" href="#main" aria-label="E. SPACE — Trang chủ"><img class="brand-emblem" src="assets/logo-pavilion.webp" alt="" width="783" height="518"><span>E. SPACE</span><span class="brand-rule" aria-hidden="true"></span></a>
+    <nav class="main-nav" aria-label="Điều hướng chính">
+      <a class="nav-item current" href="#main" aria-current="page"><img src="assets/icon-home.webp" alt=""><span>Trang chủ</span></a>
+      <button class="nav-item" data-open="vocabulary"><img src="assets/icon-book.webp" alt=""><span>Từ vựng</span></button>
+      <button class="nav-item" data-journey><img src="assets/icon-trophy.webp" alt=""><span>Thành tích</span></button>
+      <button class="nav-item" data-open="grammar"><img src="assets/icon-grammar.webp" alt=""><span>Ngữ pháp</span></button>
+      <button class="nav-item" data-open="ets"><img src="assets/icon-exam.webp" alt=""><span>Luyện đề</span></button>
+    </nav>
+  </aside>
+  <header class="mobile-header"><a href="#main" class="mobile-brand"><img src="assets/logo-pavilion.webp" alt=""><span>E. SPACE</span></a><a href="asset-gallery.html" class="mobile-preview">Bản xem trước</a></header>
+  <main id="main" class="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-landscape" aria-hidden="true"></div>
+      <img class="hero-frame" src="assets/hero-frame.webp" alt="">
+      <div class="hero-character" aria-hidden="true"><img src="assets/hero-character.webp" alt="" width="1100" height="1203"></div>
+      <div class="hero-copy"><h1 id="hero-title">Học tiếng Anh<span>trên con đường tu luyện.</span></h1><p>Tích lũy từ vựng, rèn ngữ pháp, vượt ải TOEIC.</p><a class="jade-button hero-button" href="#skills">Bắt đầu hành trình<img class="arrow" src="assets/icon-arrow.webp" alt=""></a></div>
+    </section>
+    <section class="progression" id="journey" aria-label="Cảnh giới và tiến độ minh họa">
+      <img class="panel-background" src="assets/progress-panel.webp" alt="">
+      <div class="realm"><img class="realm-emblem" src="assets/realm-emblem.webp" alt="" width="1075" height="1103"><div class="realm-copy"><p>Cảnh giới hiện tại</p><h2>Luyện Khí<img src="assets/ornament-cloud.webp" alt=""></h2></div></div>
+      <div class="experience"><div class="experience-top"><h3>Level <strong>1</strong></h3><span class="numeric">0 / 281 EXP</span></div><div class="experience-track" role="progressbar" aria-label="EXP minh họa" aria-valuemin="0" aria-valuemax="281" aria-valuenow="0" aria-valuetext="0 trên 281 EXP"><span class="experience-fill"></span><span class="experience-glint" aria-hidden="true"></span></div><div class="experience-bottom"><span>Còn 281 EXP đến Cảnh giới tiếp theo: <strong>Trúc Cơ</strong></span><span class="numeric">Tổng 0 EXP</span></div></div>
+    </section>
+    <div class="journey-detail" id="journey-detail" hidden tabindex="-1"><div><h2>Hành trình tu luyện</h2><p>Đây là trạng thái minh họa theo ảnh mẫu. Level, cảnh giới và EXP chưa được kết nối với tài khoản hoặc lưu kết quả học.</p></div><button class="close-button" data-close-journey aria-label="Đóng thông tin hành trình">Đóng</button></div>
+    <section class="skills" id="skills" aria-labelledby="skills-title">
+      <div class="section-title"><img src="assets/ornament-cloud.webp" alt=""><h2 id="skills-title">Kỹ năng</h2><img class="title-flourish" src="assets/ornament-cloud.webp" alt=""></div>
+      <div class="skill-grid">
+        <article class="skill-card" id="vocabulary-card">
+          <img class="panel-background" src="assets/panel-frame.webp" alt="">
+          <img class="skill-art book-art" src="assets/skill-vocabulary.webp" alt="Quyển bí kíp từ vựng xanh ngọc" width="1113" height="1019">
+          <div class="skill-copy"><h3>Từ Vựng</h3><p class="english" lang="en">Vocabulary</p><div class="badges"><span><img class="green-icon" src="assets/icon-book.webp" alt="">74 bài học</span><span><img src="assets/icon-layers.webp" alt="">1670 từ</span></div></div>
+          <button class="jade-button card-button" data-open="vocabulary" aria-expanded="false" aria-controls="lesson-preview">Xem các bài học<img class="arrow" src="assets/icon-arrow.webp" alt=""></button>
+        </article>
+        <article class="skill-card" id="grammar-card">
+          <img class="panel-background" src="assets/panel-frame.webp" alt="">
+          <img class="skill-art scroll-art" src="assets/skill-grammar.webp" alt="Cuộn ngữ pháp cùng bút lông" width="1062" height="1030">
+          <div class="skill-copy"><h3>Ngữ Pháp</h3><p class="english" lang="en">Grammar</p><div class="badges grammar-badges"><span><img class="green-icon" src="assets/icon-book.webp" alt="">Ngữ pháp TOEIC</span><span><img src="assets/icon-flask.webp" alt="">Lý thuyết & luyện tập</span></div></div>
+          <button class="jade-button card-button" data-open="grammar" aria-expanded="false" aria-controls="lesson-preview">Xem các bài học<img class="arrow" src="assets/icon-arrow.webp" alt=""></button>
+        </article>
+        <article class="skill-card" id="ets-card">
+          <img class="panel-background" src="assets/panel-frame.webp" alt="">
+          <img class="skill-art portal-art" src="assets/skill-portal.webp" alt="Cổng thử thách luyện đề TOEIC" width="1159" height="1135">
+          <div class="skill-copy"><h3>TOEIC 2024</h3><p class="english" lang="en">Listening & Reading</p><div class="badges"><span><img src="assets/icon-headphones.webp" alt="">10 đề</span><span><img src="assets/icon-layers.webp" alt="">200 câu / đề</span></div><p class="exam-note">Luyện đề TOEIC, chinh phục mục tiêu.</p></div>
+          <button class="jade-button card-button" data-open="ets" aria-expanded="false" aria-controls="lesson-preview">Luyện đề ngay<img class="arrow" src="assets/icon-arrow.webp" alt=""></button>
+        </article>
+      </div>
+    </section>
+    <section class="lesson-preview" id="lesson-preview" aria-labelledby="preview-title" hidden><div class="preview-heading"><h2 id="preview-title" tabindex="-1"></h2><button class="close-button" data-close-preview aria-label="Đóng danh sách bài học">Đóng</button></div><p class="preview-note">Xem nội dung có trong source cũ. Bản HTML chưa mở phiên học hoặc lưu kết quả.</p><ul class="lesson-list"></ul></section>
+    <footer class="footer"><span>Bản mẫu giao diện · Tiến độ minh họa theo ảnh</span><a href="asset-gallery.html">Xem 23 asset đã tách<img src="assets/icon-arrow.webp" alt=""></a></footer>
+  </main>
+  <nav class="mobile-nav" aria-label="Điều hướng trên điện thoại"><a class="current" href="#main" aria-current="page"><img src="assets/icon-home.webp" alt=""><span>Trang chủ</span></a><button data-open="vocabulary"><img src="assets/icon-book.webp" alt=""><span>Từ vựng</span></button><button data-journey><img src="assets/icon-trophy.webp" alt=""><span>Thành tích</span></button><button data-open="grammar"><img src="assets/icon-grammar.webp" alt=""><span>Ngữ pháp</span></button><button data-open="ets"><img src="assets/icon-exam.webp" alt=""><span>Luyện đề</span></button></nav>
+  <script src="home.js"></script>
+</body>
+</html>

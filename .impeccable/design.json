@@ -1,0 +1,381 @@
+{
+    "schemaVersion": 2,
+    "generatedAt": "2026-12-08T22:53:09.525Z",
+    "title": "Design System: PeakTOEIC Home",
+    "extensions": {
+        "colorMeta": {
+            "green": {
+                "role": "primary",
+                "displayName": "Xanh lá học tập",
+                "tonalRamp": [
+                    "oklch(15% 0.0400 164.32)",
+                    "oklch(26% 0.0889 164.32)",
+                    "oklch(38% 0.0889 164.32)",
+                    "oklch(49% 0.0889 164.32)",
+                    "oklch(61% 0.0889 164.32)",
+                    "oklch(72% 0.0889 164.32)",
+                    "oklch(84% 0.0889 164.32)",
+                    "oklch(95% 0.0222 164.32)"
+                ]
+            },
+            "green-hover": {
+                "role": "primary",
+                "displayName": "Xanh lá đậm",
+                "tonalRamp": [
+                    "oklch(15% 0.0331 164.25)",
+                    "oklch(26% 0.0735 164.25)",
+                    "oklch(38% 0.0735 164.25)",
+                    "oklch(49% 0.0735 164.25)",
+                    "oklch(61% 0.0735 164.25)",
+                    "oklch(72% 0.0735 164.25)",
+                    "oklch(84% 0.0735 164.25)",
+                    "oklch(95% 0.0184 164.25)"
+                ]
+            },
+            "rail": {
+                "role": "primary",
+                "displayName": "Xanh rừng",
+                "tonalRamp": [
+                    "oklch(15% 0.0232 171.34)",
+                    "oklch(26% 0.0515 171.34)",
+                    "oklch(38% 0.0515 171.34)",
+                    "oklch(49% 0.0515 171.34)",
+                    "oklch(61% 0.0515 171.34)",
+                    "oklch(72% 0.0515 171.34)",
+                    "oklch(84% 0.0515 171.34)",
+                    "oklch(95% 0.0129 171.34)"
+                ]
+            },
+            "hero": {
+                "role": "primary",
+                "displayName": "Xanh rừng sâu",
+                "tonalRamp": [
+                    "oklch(15% 0.0228 165.54)",
+                    "oklch(26% 0.0508 165.54)",
+                    "oklch(38% 0.0508 165.54)",
+                    "oklch(49% 0.0508 165.54)",
+                    "oklch(61% 0.0508 165.54)",
+                    "oklch(72% 0.0508 165.54)",
+                    "oklch(84% 0.0508 165.54)",
+                    "oklch(95% 0.0127 165.54)"
+                ]
+            },
+            "mint": {
+                "role": "primary",
+                "displayName": "Bạc hà",
+                "tonalRamp": [
+                    "oklch(15% 0.0067 158.24)",
+                    "oklch(26% 0.0149 158.24)",
+                    "oklch(38% 0.0149 158.24)",
+                    "oklch(49% 0.0149 158.24)",
+                    "oklch(61% 0.0149 158.24)",
+                    "oklch(72% 0.0149 158.24)",
+                    "oklch(84% 0.0149 158.24)",
+                    "oklch(95% 0.0037 158.24)"
+                ]
+            },
+            "light": {
+                "role": "primary",
+                "displayName": "Bạc hà sáng",
+                "tonalRamp": [
+                    "oklch(15% 0.0082 155.81)",
+                    "oklch(26% 0.0182 155.81)",
+                    "oklch(38% 0.0182 155.81)",
+                    "oklch(49% 0.0182 155.81)",
+                    "oklch(61% 0.0182 155.81)",
+                    "oklch(72% 0.0182 155.81)",
+                    "oklch(84% 0.0182 155.81)",
+                    "oklch(95% 0.0045 155.81)"
+                ]
+            },
+            "canvas": {
+                "role": "neutral",
+                "displayName": "Nền sương xanh",
+                "tonalRamp": [
+                    "oklch(15% 0.0015 174.48)",
+                    "oklch(26% 0.0034 174.48)",
+                    "oklch(38% 0.0034 174.48)",
+                    "oklch(49% 0.0034 174.48)",
+                    "oklch(61% 0.0034 174.48)",
+                    "oklch(72% 0.0034 174.48)",
+                    "oklch(84% 0.0034 174.48)",
+                    "oklch(95% 0.0009 174.48)"
+                ]
+            },
+            "surface": {
+                "role": "neutral",
+                "displayName": "Trắng bề mặt",
+                "tonalRamp": [
+                    "oklch(15% 0.0000 89.88)",
+                    "oklch(26% 0.0000 89.88)",
+                    "oklch(38% 0.0000 89.88)",
+                    "oklch(49% 0.0000 89.88)",
+                    "oklch(61% 0.0000 89.88)",
+                    "oklch(72% 0.0000 89.88)",
+                    "oklch(84% 0.0000 89.88)",
+                    "oklch(95% 0.0000 89.88)"
+                ]
+            },
+            "ink": {
+                "role": "neutral",
+                "displayName": "Mực xanh",
+                "tonalRamp": [
+                    "oklch(15% 0.0209 170.84)",
+                    "oklch(26% 0.0463 170.84)",
+                    "oklch(38% 0.0463 170.84)",
+                    "oklch(49% 0.0463 170.84)",
+                    "oklch(61% 0.0463 170.84)",
+                    "oklch(72% 0.0463 170.84)",
+                    "oklch(84% 0.0463 170.84)",
+                    "oklch(95% 0.0116 170.84)"
+                ]
+            },
+            "muted": {
+                "role": "neutral",
+                "displayName": "Xanh xám",
+                "tonalRamp": [
+                    "oklch(15% 0.0111 166.78)",
+                    "oklch(26% 0.0248 166.78)",
+                    "oklch(38% 0.0248 166.78)",
+                    "oklch(49% 0.0248 166.78)",
+                    "oklch(61% 0.0248 166.78)",
+                    "oklch(72% 0.0248 166.78)",
+                    "oklch(84% 0.0248 166.78)",
+                    "oklch(95% 0.0062 166.78)"
+                ]
+            },
+            "line": {
+                "role": "neutral",
+                "displayName": "Viền sương",
+                "tonalRamp": [
+                    "oklch(15% 0.0056 156.98)",
+                    "oklch(26% 0.0125 156.98)",
+                    "oklch(38% 0.0125 156.98)",
+                    "oklch(49% 0.0125 156.98)",
+                    "oklch(61% 0.0125 156.98)",
+                    "oklch(72% 0.0125 156.98)",
+                    "oklch(84% 0.0125 156.98)",
+                    "oklch(95% 0.0031 156.98)"
+                ]
+            },
+            "focus": {
+                "role": "accent",
+                "displayName": "Hổ phách focus",
+                "tonalRamp": [
+                    "oklch(15% 0.0528 63.89)",
+                    "oklch(26% 0.1173 63.89)",
+                    "oklch(38% 0.1173 63.89)",
+                    "oklch(49% 0.1173 63.89)",
+                    "oklch(61% 0.1173 63.89)",
+                    "oklch(72% 0.1173 63.89)",
+                    "oklch(84% 0.1173 63.89)",
+                    "oklch(95% 0.0293 63.89)"
+                ]
+            },
+            "filter-tray": {
+                "role": "neutral",
+                "displayName": "Khay lọc",
+                "tonalRamp": [
+                    "oklch(15% 0.0037 157.09)",
+                    "oklch(26% 0.0083 157.09)",
+                    "oklch(38% 0.0083 157.09)",
+                    "oklch(49% 0.0083 157.09)",
+                    "oklch(61% 0.0083 157.09)",
+                    "oklch(72% 0.0083 157.09)",
+                    "oklch(84% 0.0083 157.09)",
+                    "oklch(95% 0.0021 157.09)"
+                ]
+            },
+            "progress-track": {
+                "role": "neutral",
+                "displayName": "Rãnh tiến độ",
+                "tonalRamp": [
+                    "oklch(15% 0.0045 155.09)",
+                    "oklch(26% 0.0100 155.09)",
+                    "oklch(38% 0.0100 155.09)",
+                    "oklch(49% 0.0100 155.09)",
+                    "oklch(61% 0.0100 155.09)",
+                    "oklch(72% 0.0100 155.09)",
+                    "oklch(84% 0.0100 155.09)",
+                    "oklch(95% 0.0025 155.09)"
+                ]
+            }
+        },
+        "typographyMeta": {
+            "headline": {
+                "displayName": "Tiêu đề trang",
+                "purpose": "Tiêu đề Home ở desktop; thu nhỏ theo breakpoint."
+            },
+            "welcome": {
+                "displayName": "Tiêu đề khối chào",
+                "purpose": "Chữ trên nền xanh rừng sâu."
+            },
+            "title": {
+                "displayName": "Tiêu đề phần",
+                "purpose": "Các phần thư viện và luyện đề."
+            },
+            "card-title": {
+                "displayName": "Tên nội dung",
+                "purpose": "Tên nhóm kỹ năng trên thẻ."
+            },
+            "body": {
+                "displayName": "Chữ nền",
+                "purpose": "Be Vietnam Pro tự lưu, đăng ký Peak Sans; có fallback sans-serif."
+            },
+            "button": {
+                "displayName": "Nhãn nút",
+                "purpose": "Hành động chính và nút thường."
+            },
+            "label": {
+                "displayName": "Nhãn nhỏ",
+                "purpose": "Bộ lọc và chú thích."
+            }
+        },
+        "shadows": [],
+        "motion": [
+            {
+                "name": "study-ease",
+                "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+                "purpose": "Đường cong chuyển trạng thái của Home."
+            },
+            {
+                "name": "controls",
+                "value": "170ms",
+                "purpose": "Nền/viền nút, màu/nền điều hướng và bộ lọc."
+            },
+            {
+                "name": "course-preview",
+                "value": "180ms",
+                "purpose": "Nền/viền thẻ, dịch mũi tên 3px và animation đổi nền xem trước."
+            },
+            {
+                "name": "reduced-motion",
+                "value": "prefers-reduced-motion: reduce",
+                "purpose": "Tắt animation, transition-duration 0ms; cuộn tức thời."
+            }
+        ],
+        "breakpoints": [
+            {
+                "name": "wide-min",
+                "value": "1600px"
+            },
+            {
+                "name": "compact-desktop-max",
+                "value": "1320px"
+            },
+            {
+                "name": "support-below-max",
+                "value": "1100px"
+            },
+            {
+                "name": "collapsed-navigation-max",
+                "value": "800px"
+            },
+            {
+                "name": "single-column-max",
+                "value": "560px"
+            },
+            {
+                "name": "narrow-mobile-max",
+                "value": "360px"
+            }
+        ]
+    },
+    "components": [
+        {
+            "name": "Nút thường",
+            "kind": "button",
+            "refersTo": "button",
+            "description": "Biến thể nút đang có trên Home; trạng thái hover, focus và disabled giữ theo mã nguồn.",
+            "html": "<button class=\"ds-button\" type=\"button\">Đăng nhập<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h15m-6-6 6 6-6 6\"/></svg></button>",
+            "css": ".ds-button{font-family:'Peak Sans',sans-serif;line-height:1.65;display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:44px;padding:10px 18px;border:1px solid;border-radius:8px;font-size:13px;font-weight:600;cursor:pointer;background:#fff;color:#183c31;border-color:#dde6e0;transition:background 170ms cubic-bezier(0.16,1,0.3,1),border-color 170ms cubic-bezier(0.16,1,0.3,1)}.ds-button svg{width:20px;height:20px;flex:0 0 auto}.ds-button:hover{background:#eaf2ed;border-color:#aac5b5}.ds-button:focus-visible{outline:3px solid #a36318;outline-offset:4px}.ds-button:disabled{opacity:.55;cursor:not-allowed}@media(prefers-reduced-motion:reduce){.ds-button{transition-duration:0ms}}"
+        },
+        {
+            "name": "Nút chính",
+            "kind": "button",
+            "refersTo": "button-primary",
+            "description": "Biến thể nút đang có trên Home; trạng thái hover, focus và disabled giữ theo mã nguồn.",
+            "html": "<button class=\"ds-button-primary\" type=\"button\">Xem bộ đề<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h15m-6-6 6 6-6 6\"/></svg></button>",
+            "css": ".ds-button-primary{font-family:'Peak Sans',sans-serif;line-height:1.65;display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:44px;padding:10px 18px;border:1px solid;border-radius:8px;font-size:13px;font-weight:600;cursor:pointer;background:#216f52;color:#fff;border-color:transparent;transition:background 170ms cubic-bezier(0.16,1,0.3,1),border-color 170ms cubic-bezier(0.16,1,0.3,1)}.ds-button-primary svg{width:20px;height:20px;flex:0 0 auto}.ds-button-primary:hover{background:#19563f;border-color:transparent}.ds-button-primary:focus-visible{outline:3px solid #a36318;outline-offset:4px}.ds-button-primary:disabled{opacity:.55;cursor:not-allowed}@media(prefers-reduced-motion:reduce){.ds-button-primary{transition-duration:0ms}}"
+        },
+        {
+            "name": "Nút sáng",
+            "kind": "button",
+            "refersTo": "button-light",
+            "description": "Biến thể nút đang có trên Home; trạng thái hover, focus và disabled giữ theo mã nguồn.",
+            "html": "<button class=\"ds-button-light\" type=\"button\">Chọn nội dung học<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h15m-6-6 6 6-6 6\"/></svg></button>",
+            "css": ".ds-button-light{font-family:'Peak Sans',sans-serif;line-height:1.65;display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:44px;padding:10px 18px;border:1px solid;border-radius:8px;font-size:13px;font-weight:600;cursor:pointer;background:#e6f3ea;color:#153f33;border-color:transparent;transition:background 170ms cubic-bezier(0.16,1,0.3,1),border-color 170ms cubic-bezier(0.16,1,0.3,1)}.ds-button-light svg{width:20px;height:20px;flex:0 0 auto}.ds-button-light:hover{background:#fff;border-color:transparent}.ds-button-light:focus-visible{outline:3px solid #a36318;outline-offset:4px}.ds-button-light:disabled{opacity:.55;cursor:not-allowed}@media(prefers-reduced-motion:reduce){.ds-button-light{transition-duration:0ms}}"
+        },
+        {
+            "name": "Tìm nội dung",
+            "kind": "input",
+            "refersTo": "search",
+            "description": "Khung tìm kiếm có focus-within; bản hẹp dùng chữ nhập 16px.",
+            "html": "<label class=\"ds-search\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" aria-hidden=\"true\"><circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\"/><path d=\"m16 16 4.5 4.5\"/></svg><input type=\"search\" aria-label=\"Tìm nội dung học\" placeholder=\"Bạn muốn học gì?\"></label>",
+            "css": ".ds-search{font-family:'Peak Sans',sans-serif;line-height:1.65;display:flex;align-items:center;gap:8px;width:232px;min-width:140px;min-height:42px;padding:0 10px;border:1px solid #dde6e0;border-radius:8px;background:#fff;color:#61736b}.ds-search svg{width:17px;height:17px;flex:0 0 auto}.ds-search input{font-family:'Peak Sans',sans-serif;line-height:1.65;min-width:0;width:100%;height:40px;border:0;outline:0;padding:0;background:transparent;color:#183c31;font-size:12px;caret-color:#216f52}.ds-search input::placeholder{color:#66786e;opacity:1}.ds-search:focus-within{outline:3px solid #a36318;outline-offset:3px}.ds-search input:focus-visible{outline:0}.ds-search input::-webkit-search-cancel-button{appearance:none}@media(max-width:560px){.ds-search{width:100%;min-height:44px}.ds-search input{height:42px;font-size:16px}.ds-search input::placeholder{font-size:13px}}"
+        },
+        {
+            "name": "Điều hướng rail",
+            "kind": "nav",
+            "refersTo": "navigation-current",
+            "description": "Trạng thái desktop trong rail xanh rừng; liên kết mẫu dùng đích cùng trang.",
+            "html": "<nav class=\"ds-nav\" aria-label=\"Điều hướng minh họa\"><a href=\"#ds-home\" aria-current=\"page\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 5c-3-2-6-2-9-1v15c3-1 6-1 9 1 3-2 6-2 9-1V4c-3-1-6-1-9 1Zm0 0v15\"/></svg>Tổng quan</a><a href=\"#ds-library\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 5c-3-2-6-2-9-1v15c3-1 6-1 9 1 3-2 6-2 9-1V4c-3-1-6-1-9 1Zm0 0v15\"/></svg>Nội dung học</a></nav>",
+            "css": ".ds-nav{font-family:'Peak Sans',sans-serif;line-height:1.65;display:flex;flex-direction:column;gap:8px;width:180px;padding:18px;background:#153f33}.ds-nav a{display:flex;align-items:center;gap:12px;min-height:46px;padding:10px 14px;border-radius:9px;color:#c7d9cd;font-size:13px;text-decoration:none;transition:background 170ms cubic-bezier(0.16,1,0.3,1),color 170ms cubic-bezier(0.16,1,0.3,1)}.ds-nav svg{width:20px;height:20px;flex:0 0 auto}.ds-nav a:hover{background:#235142;color:#fff}.ds-nav a[aria-current=page]{background:#e5f0e9;color:#183c31;font-weight:600}.ds-nav a:focus-visible{outline:3px solid #a36318;outline-offset:4px}@media(prefers-reduced-motion:reduce){.ds-nav a{transition-duration:0ms}}"
+        },
+        {
+            "name": "Bộ lọc nội dung",
+            "kind": "chip",
+            "refersTo": "filter-selected",
+            "description": "Nhóm nút lọc có aria-pressed, trạng thái được chọn nền trắng.",
+            "html": "<div class=\"ds-filters\" role=\"group\" aria-label=\"Lọc nội dung học\"><button type=\"button\" aria-pressed=\"true\">Tất cả</button><button type=\"button\" aria-pressed=\"false\">Kiến thức</button><button type=\"button\" aria-pressed=\"false\">Kỹ năng</button></div>",
+            "css": ".ds-filters{font-family:'Peak Sans',sans-serif;line-height:1.65;display:inline-flex;align-items:center;gap:4px;padding:4px;border-radius:8px;background:#e9efeb}.ds-filters button{font-family:'Peak Sans',sans-serif;line-height:1.65;min-height:34px;padding:5px 11px;border:0;border-radius:5px;background:transparent;color:#61736b;font-size:12px;font-weight:500;white-space:nowrap;cursor:pointer;transition:background 170ms cubic-bezier(0.16,1,0.3,1),color 170ms cubic-bezier(0.16,1,0.3,1)}.ds-filters button:hover{color:#183c31}.ds-filters button[aria-pressed=true]{background:#fff;color:#183c31}.ds-filters button:focus-visible{outline:3px solid #a36318;outline-offset:4px}@media(max-width:560px){.ds-filters button{min-height:36px;padding-inline:16px}}@media(prefers-reduced-motion:reduce){.ds-filters button{transition-duration:0ms}}"
+        },
+        {
+            "name": "Thẻ nội dung",
+            "kind": "card",
+            "refersTo": "course-card",
+            "description": "Nút thẻ của thư viện. SVG biểu tượng chỉ thay vị trí ảnh trong bảng mẫu; ứng dụng dùng ảnh gốc cục bộ.",
+            "html": "<button class=\"ds-course\" type=\"button\" aria-expanded=\"false\"><span class=\"ds-course-art\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 5c-3-2-6-2-9-1v15c3-1 6-1 9 1 3-2 6-2 9-1V4c-3-1-6-1-9 1Zm0 0v15\"/></svg></span><span class=\"ds-course-copy\"><strong>Từ vựng</strong><span>600+ từ cốt lõi</span><span class=\"ds-course-action\">Xem nội dung<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h15m-6-6 6 6-6 6\"/></svg></span></span></button>",
+            "css": ".ds-course{font-family:'Peak Sans',sans-serif;line-height:1.65;display:flex;align-items:center;gap:16px;min-width:0;padding:14px;border:1px solid #dde6e0;border-radius:14px;background:#fff;text-align:left;color:#183c31;cursor:pointer;transition:background 180ms cubic-bezier(0.16,1,0.3,1),border-color 180ms cubic-bezier(0.16,1,0.3,1)}.ds-course:hover{border-color:#a5c4b2;background:#f9fcfa}.ds-course[aria-expanded=true]{border-color:#216f52;background:#e5f0e9}.ds-course-art{display:flex;align-items:center;justify-content:center;width:94px;height:112px;flex:0 0 94px;border-radius:9px;background:#e5f0e9}.ds-course-art svg{width:36px;height:36px;color:#216f52}.ds-course-copy{display:flex;flex-direction:column;min-width:0}.ds-course-copy>strong{font-size:17px;font-weight:600;letter-spacing:-.025em}.ds-course-copy>span{margin-top:4px;color:#61736b;font-size:12px}.ds-course-copy .ds-course-action{display:flex;align-items:center;gap:8px;margin-top:18px;color:#216f52;font-size:12px;font-weight:500}.ds-course-action svg{width:16px;height:16px;transition:transform 180ms cubic-bezier(0.16,1,0.3,1)}.ds-course:hover .ds-course-action svg{transform:translateX(3px)}.ds-course:focus-visible{outline:3px solid #a36318;outline-offset:4px}@media(max-width:1320px){.ds-course{gap:10px;padding:12px}.ds-course-art{width:76px;flex-basis:76px;height:100px}.ds-course-copy>strong{font-size:15px}}@media(max-width:1100px){.ds-course-art{width:104px;flex-basis:104px;height:112px}.ds-course-copy>strong{font-size:17px}}@media(max-width:560px){.ds-course{gap:18px}.ds-course-art{width:100px;flex-basis:100px;height:104px}.ds-course-copy .ds-course-action{margin-top:14px}}@media(max-width:360px){.ds-course{gap:14px}.ds-course-art{width:84px;flex-basis:84px;height:100px}.ds-course-copy>strong{font-size:16px}}@media(prefers-reduced-motion:reduce){.ds-course,.ds-course-action svg{transition-duration:0ms}}"
+        },
+        {
+            "name": "Tiến độ mẫu",
+            "kind": "custom",
+            "refersTo": "progress-panel",
+            "description": "Trích phần EXP dùng progress native và nhãn dữ liệu mẫu; không minh họa dữ liệu người dùng thật.",
+            "html": "<section class=\"ds-progress\" aria-labelledby=\"ds-progress-title\"><div class=\"ds-progress-heading\"><h2 id=\"ds-progress-title\">Hành trình của bạn</h2><span>Dữ liệu mẫu</span></div><div class=\"ds-exp-label\"><strong>0 <span>EXP</span></strong><span>/ 281 EXP</span></div><progress max=\"281\" value=\"0\" aria-label=\"EXP level 1\"></progress><p>Còn 281 EXP đến level 2</p></section>",
+            "css": ".ds-progress{font-family:'Peak Sans',sans-serif;line-height:1.65;width:232px;padding:22px 20px;border:1px solid #dde6e0;border-radius:14px;background:#fff;color:#183c31}.ds-progress-heading{display:flex;align-items:baseline;justify-content:space-between;gap:8px}.ds-progress-heading h2{margin:0;font-size:14px;line-height:1.5;font-weight:600}.ds-progress-heading>span{color:#61736b;font-size:11px;white-space:nowrap}.ds-exp-label{display:flex;align-items:baseline;justify-content:space-between;margin-top:22px;font-variant-numeric:tabular-nums}.ds-exp-label strong{font-size:21px;font-weight:600}.ds-exp-label strong>span{font-size:12px;font-weight:500;color:#61736b}.ds-exp-label>span{font-size:12px;color:#61736b}.ds-progress progress{display:block;width:100%;height:6px;margin-top:10px;border:0;border-radius:10px;overflow:hidden;appearance:none;background:#e5ece7}.ds-progress progress::-webkit-progress-bar{background:#e5ece7}.ds-progress progress::-webkit-progress-value{background:#216f52}.ds-progress progress::-moz-progress-bar{background:#216f52}.ds-progress p{margin:9px 0 0;color:#61736b;font-size:12px}@media(max-width:1320px){.ds-progress{padding-inline:16px}}@media(max-width:560px){.ds-progress{padding:22px}.ds-progress-heading h2{font-size:16px}}"
+        },
+        {
+            "name": "Xem trước inline",
+            "kind": "custom",
+            "refersTo": "course-preview",
+            "description": "Phần mô tả trên nền bạc hà giữ lời giải thích giới hạn của bản xem trước. Snippet tĩnh không chứa logic mở/đóng.",
+            "html": "<section class=\"ds-preview\" aria-labelledby=\"ds-preview-title\"><div><h3 id=\"ds-preview-title\" tabindex=\"-1\">Từ vựng</h3><p>600+ từ vựng TOEIC thiết yếu theo 15 chủ đề công sở, kèm thẻ ghi nhớ, phiên âm và ví dụ ngữ cảnh.</p><span>Bài học chưa mở trong bản xem trước.</span></div><button type=\"button\" aria-label=\"Đóng xem trước\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" aria-hidden=\"true\"><path d=\"m6 6 12 12M6 18 18 6\"/></svg></button></section>",
+            "css": ".ds-preview{font-family:'Peak Sans',sans-serif;line-height:1.65;display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding:20px;margin:0 0 16px;background:#e5f0e9;color:#183c31;border-radius:12px;animation:ds-preview-enter 180ms cubic-bezier(0.16,1,0.3,1)}.ds-preview h3{margin:0;font-size:17px;font-weight:600}.ds-preview p{max-width:68ch;margin:10px 0 0;font-size:13px}.ds-preview span{display:block;margin-top:12px;font-size:12px;color:#546c5f}.ds-preview button{display:inline-flex;align-items:center;justify-content:center;width:36px;min-width:36px;height:36px;flex-shrink:0;margin-top:-5px;padding:8px;border:0;border-radius:7px;background:transparent;color:#61736b;cursor:pointer}.ds-preview button:hover{background:#dae8df;color:#183c31}.ds-preview button svg{width:20px;height:20px}.ds-preview button:focus-visible{outline:3px solid #a36318;outline-offset:4px}.ds-preview h3:focus-visible{outline:3px solid #a36318;outline-offset:4px}@keyframes ds-preview-enter{from{background-color:#d5e8dc}to{background-color:#e5f0e9}}@media(max-width:560px){.ds-preview{padding:16px}}@media(prefers-reduced-motion:reduce){.ds-preview{animation:none}}"
+        }
+    ],
+    "narrative": {
+        "northStar": "Bàn học cá nhân",
+        "overview": "Home hiện tại có sắc xanh rừng làm điểm tựa, nền làm việc sáng hơi lạnh và các lớp bạc hà dịu. Chữ tiếng Việt rõ ràng, góc bo vừa phải và tương tác gọn tạo cảm giác tập trung, gần gũi với một không gian học thường ngày.\n\nTài liệu ghi nhận hệ thống đã triển khai trong Home, dựa trên `resources/css/home.css` và `resources/js/pages/Home.tsx`. Phạm vi này chưa xác lập hệ thống cho các màn hình khác hoặc thay thế mọi CSS cũ trong ứng dụng. Ảnh minh họa gốc được giữ dưới dạng asset cục bộ; các số liệu chưa kết nối vẫn có nhãn dữ liệu mẫu.",
+        "keyCharacteristics": [
+            "Xanh rừng, nền sáng hơi lạnh và điểm chọn bạc hà.",
+            "Be Vietnam Pro tự lưu, chữ gọn và phân cấp rõ.",
+            "Bề mặt phẳng, đường viền mảnh, góc bo vừa phải.",
+            "Điều khiển có trạng thái bàn phím và thích ứng theo chiều rộng."
+        ],
+        "rules": [],
+        "dos": [
+            "Do dùng các token của Home cho phần mở rộng thuộc cùng màn hình.",
+            "Do giữ font tự lưu, ảnh gốc cục bộ và mô tả ảnh có ý nghĩa.",
+            "Do giữ trạng thái chọn, focus bàn phím và hỗ trợ giảm chuyển động.",
+            "Do giữ nhãn “Dữ liệu mẫu” và lời giải thích giới hạn của bản xem trước."
+        ],
+        "donts": [
+            "Don't biểu diễn EXP, streak hoặc tài khoản mẫu thành dữ liệu người học thật.",
+            "Don't thêm bóng nổi vào các thẻ phẳng của Home khi chưa có quyết định thiết kế mới.",
+            "Don't coi bố cục riêng của Home là quy tắc bắt buộc cho mọi màn hình khác.",
+            "Don't dùng CSS cũ ngoài Home làm nguồn thay thế cho các token đã ghi nhận ở đây."
+        ]
+    }
+}

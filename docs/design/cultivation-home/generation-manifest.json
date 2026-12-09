@@ -1,0 +1,121 @@
+{
+  "generator": "Built-in image_gen",
+  "reference": ".impeccable/reference/cultivation-home/approved-reference.png",
+  "assets": [
+    {
+      "name": "page-background",
+      "generatedPath": "C:\\Users\\hoanc\\.codex\\generated_images\\01a257d9-f348-7453-82fe-670219018bb3\\exec-4e441caf-ad9a-4704-9615-de4bbb131034.png",
+      "prompt": "Use case: stylized-concept. Create ONE production website BACKGROUND asset based precisely on the supplied approved xianxia TOEIC UI reference. Extract/repaint only the pale ivory misty landscape underlying the MAIN CONTENT area: airy cream silk-paper sky, distant jade mountains, soft clouds along bottom, bamboo leaves descending from upper left, a small flowering white plum branch at upper right, tiny birds and a distant floating mountain at bottom right. Full landscape canvas, wide 2:1 aspect, 2048x1024 quality. Center area very pale and quiet for live HTML panels. NO UI, no panels, no buttons, no icons, no character, no letters or numbers. Preserve the reference's painterly premium Chinese cultivation fantasy art, muted emerald and ivory, gold flecks. This is a standalone background, not a screenshot or mockup."
+    },
+    {
+      "name": "hero-landscape",
+      "generatedPath": "C:\\Users\\hoanc\\.codex\\generated_images\\01a257d9-f348-7453-82fe-670219018bb3\\exec-c42f61c4-413d-4d92-b8d2-65a0b49be7c1.png",
+      "prompt": "Use case: precise-object-edit. Input image is approved UI art reference. Produce ONLY its panoramic HERO SCENERY as a separate production web asset, approximately 5:1 wide aspect. Preserve the emerald mountain world, central floating island temple on tall waterfalls, mist, pale luminous sky and subtle gold magic wisps. Left 45% is dark rich jade green softly painted negative space for HTML heading; center has mountains and waterfalls; right has distant misty dark jade. Remove the person entirely, all floating book/cards associated with him, ALL typography, button, decorative UI border, page and sidebar. Reconstruct clean scenery behind them. No text, no letters, no numbers, no UI, no frame. Keep the exact reference art direction and sweeping composition; opaque full-bleed landscape asset."
+    },
+    {
+      "name": "hero-character",
+      "generatedPath": "C:\\Users\\hoanc\\.codex\\generated_images\\01a257d9-f348-7453-82fe-670219018bb3\\exec-fda66460-aa7e-47ca-bc6f-f0bd6d330132.png",
+      "prompt": "Use case: background-extraction. From the supplied approved website reference isolate/repaint ONLY the handsome young male Chinese xianxia scholar on the right side of the hero. Preserve his face, black long high ponytail with jade and gold hairpiece, cream and emerald robes with fine gold embroidery, pose holding an open dark emerald gold magic book in left hand, raised right hand conjuring three glowing learning cards (Aa, headphones pictogram, open-book pictogram), delicate golden orbit and floating motes. Upper body to waist, complete silhouette, hair and sleeves fully within canvas with margin. Portrait 4:5 composition. True transparent background, no landscape, no UI borders, no webpage, no headlines. Letters Aa on the tiny floating card are part of the pictured artifact only; no other text. Match supplied character identity and painted material extremely closely. Single isolated character asset."
+    },
+    {
+      "name": "sidebar-landscape",
+      "generatedPath": "C:\\Users\\hoanc\\.codex\\generated_images\\01a257d9-f348-7453-82fe-670219018bb3\\exec-c50a4a79-64d4-42cd-8096-984221ebaf8f.png",
+      "prompt": "Use case: background-extraction. From the approved xianxia TOEIC website reference produce ONLY the narrow LEFT SIDEBAR scenic background, as a separate tall 1:3 production background. Top 55% deep dark forest-jade silk-like atmospheric green, calm and empty so gold logo and live menu text remain readable. Bottom 45% a beautifully detailed Chinese mountain temple with layered upturned jade roofs on a steep peak, long white cascading waterfall, evergreen pine, dense luminous mist, a few gold wisps. Fade smoothly into darker jade upper area. No logo, no navigation icons, no labels, no frame, NO TEXT, no UI. Match the original reference's exact painterly style, palette and scenery."
+    },
+    {
+      "name": "logo-pavilion",
+      "generatedPath": "C:\\Users\\hoanc\\.codex\\generated_images\\01a257d9-f348-7453-82fe-670219018bb3\\exec-6ce4a21b-977c-497f-af3f-13eccc933a39.png",
+      "prompt": "Use case: background-extraction. Isolate/regenerate ONLY the small GOLD PAVILION LOGO at upper-left of the approved reference: elegant single Chinese pagoda roof with pointed gold finial, gold curved orbital swoosh wrapping the pavilion, tiny four-point gold glint beneath. Flat refined gold-foil emblem with softly luminous edges; same precise silhouette as reference. Centered one mark, no wordmark, absolutely NO letters or text, no E.SPACE, no line below the wordmark. True transparent background with close generous margin, wide 3:2 composition, suitable for a website brand at 90px wide. Do not include background or any other UI items."
+    },
+    {
+      "name": "button-jade",
+      "generatedPath": "C:\\Users\\hoanc\\.codex\\generated_images\\01a257d9-f348-7453-82fe-670219018bb3\\exec-bffe9ed9-f0fa-48fc-995a-366192b2716d.png",
+      "prompt": "Use case: background-extraction. Extract/regenerate ONLY one EMPTY GREEN AND GOLD BUTTON from the approved reference (the Bắt đầu hành trình button). Deep emerald/jade satin fill, thin double antique gold luminous outline, distinctive pointed/scalloped outward ends, elegant tiny gold cloud scrollwork in left end, subtle jade internal light, fine finish. Very wide horizontal shape, exactly front-facing and symmetric. NO text, NO arrow, NO icons inside it. Button shape tightly fills a wide 3:1 transparent canvas (this will be 9-sliced/stretchable horizontally in code). True transparent outside the decorated silhouette, complete crisp edges, no canvas background, no UI screenshot."
+    },
+    {
+      "name": "panel-frame",
+      "generatedPath": "C:\\Users\\hoanc\\.codex\\generated_images\\01a257d9-f348-7453-82fe-670219018bb3\\exec-3bc52c43-2d64-4cfa-a09f-9b7da181ba57.png",
+      "prompt": "Use case: background-extraction. Regenerate ONLY the EMPTY SKILL CARD SURFACE AND FRAME seen beneath Kỹ năng in the approved reference. Single landscape rectangular ivory parchment panel with soft jade watercolor mountain mist along bottom, pale bamboo sprig emerging from upper right corner, fine double pale antique-gold/soft-jade outline, traditional Chinese subtly stepped round ornamental corners. Almost-white clean center, no large decoration filling the middle. Front-facing flat UI plate. Entire blank panel including opaque pale ivory fill; real alpha transparency OUTSIDE frame. Wide 2:1 aspect. NO text, no books, no scroll, no portal, no badges, no buttons, no icons. Standalone reusable painted card panel, close margins."
+    },
+    {
+      "name": "realm-emblem",
+      "generatedPath": "C:\\Users\\hoanc\\.codex\\generated_images\\01a257d9-f348-7453-82fe-670219018bb3\\exec-e490e73e-d55f-4609-80c2-d1241da0adfb.png",
+      "prompt": "Use case: background-extraction. Isolate/regenerate only the jade cultivation REALM MEDALLION from the approved UI reference's progress panel: round emerald crystal seal with elegant thin engraved golden octagonal ornamental rim, four tiny gold compass points, center glowing pale jade lotus/qi flame symbol, tiny inner star motes. Single front-facing beautiful fantasy game badge, balanced, similar to original. No text, no level numerals, no panel, no title. Square canvas, emblem fills about 85%, true alpha transparent background, complete gold tips and subtle outer luminous edges intact."
+    },
+    {
+      "name": "skill-vocabulary",
+      "generatedPath": "C:\\Users\\hoanc\\.codex\\generated_images\\01a257d9-f348-7453-82fe-670219018bb3\\exec-02b8a10e-7abd-4064-ad8c-8c136cb0632e.png",
+      "prompt": "Use case: background-extraction. Isolate/repaint only the floating EMERALD VOCABULARY BOOK illustration from the first skill card of the supplied reference. Closed jade leather spellbook at three-quarter tilted angle, refined gold filigree corners, ivory paper edges, small green silk tassel hanging left, letters 'Aa' on its front cover, thin luminous golden elliptical magic orbit and a few tiny motes. Full book and tassel within square canvas with margin. True transparent background. No landscape, no frame, no button, no other text or UI. Keep painterly emerald/ivory/gold xianxia art faithful to reference. One independent skill illustration."
+    },
+    {
+      "name": "skill-grammar",
+      "generatedPath": "C:\\Users\\hoanc\\.codex\\generated_images\\01a257d9-f348-7453-82fe-670219018bb3\\exec-b3951ef7-f090-4bf4-8755-5c4d8809c877.png",
+      "prompt": "Use case: background-extraction. Isolate/repaint only the GRAMMAR SCROLL illustration from the middle skill card of the supplied reference. A diagonally angled open cream parchment scroll with bamboo/gold roller ends and green ribbon tassel, an elegant dark jade calligraphy brush resting diagonally on parchment, small pale green qi emblem on parchment, thin warm gold elliptical magic orbit and tiny glints. Complete scroll and trailing ribbon fully contained, square canvas with margin. True alpha transparent background. No readable writing, no text, no landscape, no panel, no UI, no buttons. Match original painterly premium cultivation fantasy art."
+    },
+    {
+      "name": "skill-portal",
+      "generatedPath": "C:\\Users\\hoanc\\.codex\\generated_images\\01a257d9-f348-7453-82fe-670219018bb3\\exec-8de25fc8-a87b-43bc-b0cc-51a98e2e74d3.png",
+      "prompt": "Use case: background-extraction. Isolate/repaint only the TOEIC EXAM GATE illustration from the third skill card in the supplied reference: small ornate traditional jade pavilion gateway with two carved columns, curved emerald and antique gold tiled roof, a circular luminous pale gold magical portal suspended between columns, tiny stepping stones, a little white cloud mist around its base, small gold motes. Front three-quarter view. Complete gate/roof/base fully inside square canvas, close margin. True transparent alpha background, no rectangular scenery, no landscape outside mist base, no text, no panel or button. Match the exact delicate painterly xianxia style and scale of original reference."
+    },
+    {
+      "name": "icon-home",
+      "generatedPath": "C:\\Users\\hoanc\\.codex\\generated_images\\01a257d9-f348-7453-82fe-670219018bb3\\exec-d5be0edc-2094-44f1-a51d-9e16c0357dad.png",
+      "prompt": "Use case: background-extraction. Produce ONE isolated UI ICON derived from the approved reference: a simple Chinese-inspired HOUSE: pitched roof, small chimney, rectangular doorway, matching the sidebar home pictogram. Refined warm light gold #ead994 pictogram, confident consistent medium strokes, restrained gold-foil material, clear at 24px, mostly flat graphic not a shaded 3D object. Single centered icon, tight bounds with 12% safety margin, square canvas, true alpha transparent background. No circle, no enclosing badge, no text, no letters, no ornamental border, no webpage or other items. Match the visual vocabulary of the reference's small gold sidebar icons."
+    },
+    {
+      "name": "icon-book",
+      "generatedPath": "C:\\Users\\hoanc\\.codex\\generated_images\\01a257d9-f348-7453-82fe-670219018bb3\\exec-e246bccc-9f39-403a-af9b-73fe17228788.png",
+      "prompt": "Use case: background-extraction. Produce ONE isolated UI ICON derived from the approved reference: an OPEN BOOK with two outlined pages and central spine, matching the sidebar vocabulary pictogram. Refined warm light gold #ead994 pictogram, confident consistent medium strokes, restrained gold-foil material, clear at 24px, mostly flat graphic not a shaded 3D object. Single centered icon, tight bounds with 12% safety margin, square canvas, true alpha transparent background. No circle, no enclosing badge, no text, no letters, no ornamental border, no webpage or other items. Match the visual vocabulary of the reference's small gold sidebar icons."
+    },
+    {
+      "name": "icon-trophy",
+      "generatedPath": "C:\\Users\\hoanc\\.codex\\generated_images\\01a257d9-f348-7453-82fe-670219018bb3\\exec-5739bbf8-f5c3-4496-aef3-1a7f2e9f2c4f.png",
+      "prompt": "Use case: background-extraction. Produce ONE isolated UI ICON derived from the approved reference: a TROPHY CUP with two handles, stem and plinth, matching the achievements sidebar pictogram. Refined warm light gold #ead994 pictogram, confident consistent medium strokes, restrained gold-foil material, clear at 24px, mostly flat graphic not a shaded 3D object. Single centered icon, tight bounds with 12% safety margin, square canvas, true alpha transparent background. No circle, no enclosing badge, no text, no letters, no ornamental border, no webpage or other items. Match the visual vocabulary of the reference's small gold sidebar icons."
+    },
+    {
+      "name": "icon-grammar",
+      "generatedPath": "C:\\Users\\hoanc\\.codex\\generated_images\\01a257d9-f348-7453-82fe-670219018bb3\\exec-e08eb787-3c1d-43df-8c22-52b6d89a4bbe.png",
+      "prompt": "Use case: background-extraction. Produce ONE isolated UI ICON derived from the approved reference: a diagonal CALLIGRAPHY PEN over a small writing slate, matching the grammar sidebar pictogram. Refined warm light gold #ead994 pictogram, confident consistent medium strokes, restrained gold-foil material, clear at 24px, mostly flat graphic not a shaded 3D object. Single centered icon, tight bounds with 12% safety margin, square canvas, true alpha transparent background. No circle, no enclosing badge, no text, no letters, no ornamental border, no webpage or other items. Match the visual vocabulary of the reference's small gold sidebar icons."
+    },
+    {
+      "name": "icon-exam",
+      "generatedPath": "C:\\Users\\hoanc\\.codex\\generated_images\\01a257d9-f348-7453-82fe-670219018bb3\\exec-9b65f4cc-e782-47a7-ae8c-7558df0dd932.png",
+      "prompt": "Use case: background-extraction. Produce ONE isolated UI ICON derived from the approved reference: an outlined EXAM DOCUMENT sheet with three horizontal writing lines and folded corner, matching the sidebar practice pictogram. Refined warm light gold #ead994 pictogram, confident consistent medium strokes, restrained gold-foil material, clear at 24px, mostly flat graphic not a shaded 3D object. Single centered icon, tight bounds with 12% safety margin, square canvas, true alpha transparent background. No circle, no enclosing badge, no text, no letters, no ornamental border, no webpage or other items. Match the visual vocabulary of the reference's small gold sidebar icons."
+    },
+    {
+      "name": "icon-arrow",
+      "generatedPath": "C:\\Users\\hoanc\\.codex\\generated_images\\01a257d9-f348-7453-82fe-670219018bb3\\exec-54a870bf-a0a7-4a99-b54b-39c016393135.png",
+      "prompt": "Use case: background-extraction. Produce ONE isolated UI ICON derived from the approved reference: one thin rightward ARROW with a long straight horizontal shaft and two simple diagonal arrowhead strokes, no frame. Refined warm light gold #ead994 pictogram, confident consistent medium strokes, restrained gold-foil material, clear at 24px, mostly flat graphic not a shaded 3D object. Single centered icon, tight bounds with 12% safety margin, square canvas, true alpha transparent background. No circle, no enclosing badge, no text, no letters, no ornamental border, no webpage or other items. Match the visual vocabulary of the reference's small gold sidebar icons."
+    },
+    {
+      "name": "icon-headphones",
+      "generatedPath": "C:\\Users\\hoanc\\.codex\\generated_images\\01a257d9-f348-7453-82fe-670219018bb3\\exec-4188ee29-0929-4f59-90cc-af0f7eed1ccc.png",
+      "prompt": "Extract/repaint ONE small UI icon: simple outlined HEADPHONES pictogram from the reference's exam badge. Muted dark jade #285c42, consistent medium stroke, clear at 20px, flat refined graphic. One centered isolated symbol, tight bounds with 12% margin, square transparent alpha canvas. No circle, no panel, no text, no glow, no other icons."
+    },
+    {
+      "name": "icon-layers",
+      "generatedPath": "C:\\Users\\hoanc\\.codex\\generated_images\\01a257d9-f348-7453-82fe-670219018bb3\\exec-0947275b-b7fc-41fe-9d2a-4d663609095c.png",
+      "prompt": "Extract/repaint ONE small UI icon: a STACK of three flat diamond-shaped sheets, as the reference's 1670 words badge icon. Muted dark jade #285c42 outlines, consistent medium strokes, clear at 20px, simple refined graphic. One isolated centered icon tight bounds with 12% margin. True alpha transparent square canvas, no circle, no panel, no text, no glow, no other icons."
+    },
+    {
+      "name": "icon-flask",
+      "generatedPath": "C:\\Users\\hoanc\\.codex\\generated_images\\01a257d9-f348-7453-82fe-670219018bb3\\exec-47e7f5c0-f5d7-4fdc-8e56-a478f38cdb6a.png",
+      "prompt": "Extract/repaint ONE small UI icon: simple outlined laboratory FLASK with a little liquid inside, as the reference's grammar practice badge icon. Muted dark jade #285c42, medium consistent stroke, flat refined pictogram clear at 20px. One centered isolated icon, tight bounds with 12% safety margin, true alpha transparent square canvas. No circle, no panel, no text, no glow, no other icons."
+    },
+    {
+      "name": "ornament-cloud",
+      "generatedPath": "C:\\Users\\hoanc\\.codex\\generated_images\\01a257d9-f348-7453-82fe-670219018bb3\\exec-5a370533-dd84-4ead-9777-7a12ba18ee19.png",
+      "prompt": "Extract/repaint ONLY the small GOLD CLOUD ORNAMENT that sits immediately to the left of 'Kỹ năng' in the approved reference. A delicate traditional Chinese ruyi cloud-scroll swirl, pale antique gold #b4a05c, graceful three curled tendrils, elegant horizontal shape. Single isolated decorative glyph, NOT typography. True transparent alpha background, tight bounds, 3:2 canvas. No text, no lines of words, no panel, no other items."
+    },
+    {
+      "name": "progress-panel",
+      "generatedPath": "C:\\Users\\hoanc\\.codex\\generated_images\\01a257d9-f348-7453-82fe-670219018bb3\\exec-fe0f401d-9b13-448d-a19f-1a00da2660c1.png",
+      "prompt": "Regenerate ONLY the EMPTY WIDE PROGRESSION PANEL BACKGROUND in the supplied xianxia UI reference, as a production web plate. Long horizontal ivory parchment panel, thin double antique gold and muted jade frame, subtly stepped Chinese ornamental corners. Faint misty jade mountains along bottom and at left/right, otherwise nearly white blank center. Extremely wide horizontal panel within 3:1 canvas, will stretch horizontally. NO medal, NO divider, NO progress bar, NO text, NO numbers, NO icons. Complete framed blank panel with opaque ivory interior, true transparent alpha outside. Close margin. Match the original refined low-contrast painted material."
+    },
+    {
+      "name": "hero-frame",
+      "generatedPath": "C:\\Users\\hoanc\\.codex\\generated_images\\01a257d9-f348-7453-82fe-670219018bb3\\exec-0624d763-994d-4f40-8896-dfcc7c3b715d.png",
+      "prompt": "Regenerate ONLY the thin ornamental GOLD HERO FRAME from the approved UI reference. Long landscape rectangular double hairline pale antique-gold border with subtle stepped Chinese cloud corners, rounded inset corners, understated and elegant, not heavy baroque. Very wide 3:1 canvas, close margin. Both INTERIOR AND EXTERIOR completely transparent alpha; ONLY the thin border has pixels. NO fill, NO landscape, NO person, NO dark rectangle, NO typography, NO button, NO icons. This independent transparent frame will overlay a separately coded hero banner."
+    }
+  ]
+}

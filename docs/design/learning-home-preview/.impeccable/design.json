@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-09T00:00:00Z",
+  "title": "Design System: English Space learning-home preview",
+  "extensions": {
+    "colorMeta": {
+      "accent": { "role": "primary", "displayName": "Learning green" },
+      "rail": { "role": "primary", "displayName": "Ink teal navigation" },
+      "mint": { "role": "secondary", "displayName": "Vocabulary mint" },
+      "lavender": { "role": "tertiary", "displayName": "Grammar lavender" },
+      "exam": { "role": "primary", "displayName": "Exam teal" },
+      "bg": { "role": "neutral", "displayName": "Cool daylight canvas" },
+      "paper": { "role": "neutral", "displayName": "Paper surface" }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Desktop introduction", "purpose": "Hero at widths of at least 1060px; local Be Vietnam Pro is registered as Vietnam." },
+      "headline": { "displayName": "Vocabulary title", "purpose": "Leading learning module at widths of at least 1060px." },
+      "body": { "displayName": "Inherited body", "purpose": "Base page typography; individual module copy uses smaller sizes." }
+    },
+    "shadows": [],
+    "motion": [
+      { "name": "navigation", "value": "background .18s, color .18s", "purpose": "Navigation hover state." },
+      { "name": "primary-button", "value": "background .2s", "purpose": "Primary button hover state." },
+      { "name": "text-arrow", "value": "transform .2s", "purpose": "Arrow translates 4px on text-button hover." },
+      { "name": "word-change", "value": ".28s cubic-bezier(.16,1,.3,1)", "purpose": "Opacity and clip-path reveal when the vocabulary word changes; disabled under reduced motion." }
+    ],
+    "breakpoints": [
+      { "name": "wide-min", "value": "1600px" },
+      { "name": "desktop-max", "value": "1200px" },
+      { "name": "desktop-final-overrides-min", "value": "1060px" },
+      { "name": "icon-rail-max", "value": "1050px" },
+      { "name": "stack-content-max", "value": "820px" },
+      { "name": "mobile-max", "value": "560px" },
+      { "name": "small-mobile-max", "value": "370px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary lesson button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The vocabulary action; literal colors preserve its source-specific palette. Font falls back if Vietnam is unavailable in the host.",
+      "html": "<button class=\"ds-primary\">Xem các bài học <svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 12h15m-6-6 6 6-6 6\"/></svg></button>",
+      "css": ".ds-primary{display:inline-flex;align-items:center;justify-content:center;gap:23px;background:#285e4b;color:#fff;padding:10px 16px;border:0;border-radius:7px;font:500 12px/1.6 Vietnam,sans-serif;min-height:42px;cursor:pointer;transition:background .2s}.ds-primary svg{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.ds-primary:hover{background:#1b4938}.ds-primary:focus-visible{outline:3px solid #238566;outline-offset:4px}@media(prefers-reduced-motion:reduce){.ds-primary{transition:none}}"
+    },
+    {
+      "name": "Grammar module",
+      "kind": "card",
+      "refersTo": "card-grammar",
+      "description": "Compact secondary subject surface with its source title and body styles.",
+      "html": "<article class=\"ds-grammar\"><span>Grammar</span><h3>Ngữ pháp</h3><p>Hiểu cấu trúc.<br>Vững cách dùng.</p></article>",
+      "css": ".ds-grammar{background:#eeedf9;color:#62538a;border-radius:14px;padding:22px;min-height:216px;font:400 13px/1.8 Vietnam,sans-serif}.ds-grammar>span{font-size:12px}.ds-grammar h3{margin:15px 0 0;font-size:23px;font-weight:600;letter-spacing:-.035em;line-height:1.4}.ds-grammar p{margin:7px 0 0}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Focused learning workspace (provisional)",
+    "overview": "Source-extracted record of the disposable learning-home HTML preview, pending user preview feedback. Teal navigation, a cool daylight canvas, mint vocabulary, lavender grammar, and a deep teal exam module organize real learning content. This record does not establish application-wide brand decisions.",
+    "keyCharacteristics": ["Local Be Vietnam Pro", "Subject-colored learning modules", "Flat surfaces and fine dividers", "Responsive rail and bottom navigation", "Reversible vocabulary sample"],
+    "rules": [],
+    "dos": ["Do preserve theme states and visible keyboard focus.", "Do keep this record scoped to the standalone preview."],
+    "donts": ["Don't infer saved progression or real learning sessions from the preview.", "Don't replace application-wide design context with provisional preview tokens."]
+  }
+}
